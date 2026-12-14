@@ -1,0 +1,6 @@
+id=cappu_speaker_boost
+name=小米平板3 扬声器增强自启
+version=v2.0-watchdog
+versionCode=2
+author=cappu-local
+description=开机拉起「扬声器增强」前台服务，并由 root 看门狗每 60 秒巡检、进程丢失即重新拉起。不改动任何系统音频配置文件，删除本模块即完全撤销。
